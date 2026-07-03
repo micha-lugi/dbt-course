@@ -100,3 +100,16 @@ https://docs.getdbt.com/docs/configure-your-profile
 
 [0m18:05:47.937485 [debug] [MainThread]: Command `dbt debug` failed at 18:05:47.937485 after 0.52 seconds
 [0m18:05:47.937485 [debug] [MainThread]: Flushing usage events
+[0m17:43:16.408164 [debug] [MainThread]: Got an exception trying to initialize tracking
+
+
+============================== 17:43:16.588608 | 3183f36d-d19c-43b3-9e8a-1ee0b017014e ==============================
+[0m17:43:16.588608 [info ] [MainThread]: Running with dbt=1.11.7
+[0m17:43:16.589578 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'printer_width': '80', 'write_json': 'True', 'empty': 'False', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\micha\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'invocation_command': 'dbt run', 'use_colors': 'True', 'indirect_selection': 'eager', 'use_experimental_parser': 'False', 'log_path': 'logs'}
+[0m17:43:16.591088 [error] [MainThread]: Encountered an error:
+Runtime Error
+  No dbt_project.yml found at expected path C:\Users\micha\Documents\Knowhow\dbt\dbt-course\dbt_project.yml
+  Verify that each entry within packages.yml (and their transitive dependencies) contains a file named dbt_project.yml
+  
+[0m17:43:16.594268 [debug] [MainThread]: Command `dbt run` failed at 17:43:16.593108 after 0.36 seconds
+[0m17:43:16.594268 [debug] [MainThread]: Flushing usage events
