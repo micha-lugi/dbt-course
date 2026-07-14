@@ -1,5 +1,6 @@
 models:
   - name: dim_listings_cleansed
+    description: Cleansed table which contains Airbnb listings.
     data_tests:
       - minimum_row_count:
           arguments:
@@ -8,11 +9,13 @@ models:
 
     columns:
       - name: listing_id
+        description: This is a column description tag.
         data_tests:
           - not_null
           - unique
 
       - name: host_id
+        description: The unique identifier for the host of the listing.
         data_tests:
           - not_null
           - relationships:
@@ -21,6 +24,7 @@ models:
                 field: host_id
 
       - name: room_type
+        description: The type of room being listed on Airbnb.
         data_tests:
           - accepted_values:
               arguments:
@@ -30,11 +34,12 @@ models:
                           'Hotel room']
 
       - name: minimum_nights
+        description: '{{ doc("dim_listing_cleansed__minimum_nights") }}'
         data_tests:
           - positive_values
 
   - name: dim_hosts_cleansed
-
+    description: Cleansed table which contains Airbnb hosts.
     config:
       contract:
         enforced: true
