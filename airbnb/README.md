@@ -1,10 +1,12 @@
 Welcome to your new dbt project!
 
-### Using the starter project
+### Running the project
 
-Try running the following commands:
-- dbt run
-- dbt test
+Use `dbt build` to run seeds, models, and tests in dependency order.
+
+If running models and tests separately, load seed files first with `dbt seed`,
+then run `dbt run` and `dbt test`. `dbt run` does not load seeds, so models
+that reference a seed will fail if the seed table has not been created.
 
 
 ### Resources:
